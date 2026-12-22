@@ -1,0 +1,8 @@
+name : my first workflow
+on: workflow_dispatch:
+    jobs:
+        Addition:
+            runs-on: ubuntu-latest
+            steps:
+               -name: Adding two numbers
+                run: expr 5+10
