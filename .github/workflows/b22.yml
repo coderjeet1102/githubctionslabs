@@ -1,5 +1,7 @@
 name : my first workflow
-on: workflow_dispatch:
+
+on: workflow_dispatch
+
     jobs:
         Addition:
             runs-on: ubuntu-latest
